@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚨 ข่าวด่วน! ข้อมูลลับของอัฐ 🚨</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Kanit', sans-serif;
+        }
+
+        body {
+            background-color: #0d1117; /* สีดำโทน GitHub ดูเป็นมืออาชีพ */
+            color: #ffffff;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .main-card {
+            width: 100%;
+            max-width: 650px; /* กะขนาดให้พอดีแท็บเล็ต ไม่บานเกินไป */
+            background: #161b22;
+            border: 3px solid #f85149;
+            border-radius: 25px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            color: #f85149;
+            font-size: clamp(24px, 6vw, 40px);
+            margin: 15px 0;
+            line-height: 1.2;
+        }
+
+        .badge {
+            background: #e3b341;
+            color: #000;
+            padding: 5px 15px;
+            font-weight: bold;
+            border-radius: 10px;
+            display: inline-block;
+            font-size: 14px;
+        }
+
+        .meme-area {
+            width: 100%;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 20px 0;
+            border: 2px solid #30363d;
+        }
+
+        .meme-area img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .news-text {
+            font-size: clamp(16px, 4vw, 22px);
+            color: #c9d1d9;
+            margin-bottom: 25px;
+        }
+
+        .highlight {
+            color: #e3b341;
+            font-weight: bold;
+        }
+
+        .btn-back {
+            background: #238636;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            display: inline-block;
+            transition: 0.2s;
+        }
+
+        .btn-back:hover {
+            background: #2ea043;
+            transform: translateY(-2px);
+        }
+
+        /* สำหรับแท็บเล็ตและคอม */
+        @media (min-width: 768px) {
+            .main-card { padding: 40px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-card">
+        <div class="badge">📡 สัญญาณรบกวนจาก samsung</div>
+        <h1>อัฐโดนแกงผ่านแท็บเล็ต!</h1>
+        
+        <div class="meme-area">
+            <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZhcW13cHV0dmZ4Z3pxam45eGZ6eHB1Z3pxam45eGZ6eHAmZXA9djFfaW50ZXJuYWxfZ2lmX2J5X2lkJmN0PWc/ASvLIFMNySJS8/giphy.gif" alt="Funny Face">
+        </div>
+
+        <div class="news-text">
+            ระบบตรวจพบว่า <span class="highlight">"อัฐ"</span> กำลังพยายามเเดกหมู <br>
+            แต่เสียใจด้วย... มึงจะเป็นบังคนนั้นที่เเดกหมูกระทะ <br>
+            โดน <span class="highlight">ตบหัว</span> ตีนยัดปาก! 5555
+        </div>
+
+        <a href="index.html" class="btn-back">กลับไปดูตารางคะแนนพรีเมียร์ลีก (ที่มึงอยู่บ๊วย)</a>
+    </div>
+
+</body>
+</html>
